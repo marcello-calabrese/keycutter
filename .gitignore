@@ -1,0 +1,6 @@
+/target
+check.ps1
+REVIEW.md
+SPEC.md
+.cargo/
+plan.md
