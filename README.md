@@ -20,6 +20,12 @@ Built with Rust and [GPUI](https://www.gpui.rs/) (through `gpui-kit`).
 - Optional start with Windows.
 - Built-in guide.
 
+## Install
+
+Download `KeyCutter-Setup.exe` from the [latest release](https://github.com/marcello-calabrese/keycutter/releases/latest) and run it. It asks for administrator permission and installs to Program Files.
+
+Windows may show "Windows protected your PC" because the installer is not signed. Click **More info**, then **Run anyway**.
+
 ## Requirements
 
 - Windows 11
